@@ -57,5 +57,7 @@ correctly
 * Tip: Work slowly and methodically to minimize mistakes or accidental damage.
 * Warning: Ensure that the replacement screen is specifically designed for your phone model to
 * avoid compatibility issues.
-Note:
+
+**Note:**
+
 [Click Here](https://youtu.be/Om2i4kREMEo) to follow a step by step Video
