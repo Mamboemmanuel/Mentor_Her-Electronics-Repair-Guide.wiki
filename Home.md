@@ -41,8 +41,7 @@ Some of the tools and materials one may need when replacing a faulty screen. The
 * Clean the terminals on the Motherboard and the terminals on the replacement screen (functional
 * screen) using the soldering iron and the soldering wire for easy soldering and connectivity
 * Align the replacement screen with the Phone’s frame.
-* Reattach the ribbon cable to the motherboard. Make sure it is securely connected and locked in
-* place.
+* Reattach the ribbon cable to the motherboard. Make sure it is securely connected and locked in place.
 **NOTE:** Ensure correct alignment of the terminals
 * Attach the functional screen to the board using a soldering iron
 * Re-Insert the battery temporarily and power on the phone to test the new screen works
@@ -58,3 +57,5 @@ correctly
 * Tip: Work slowly and methodically to minimize mistakes or accidental damage.
 * Warning: Ensure that the replacement screen is specifically designed for your phone model to
 * avoid compatibility issues.
+Note:
+[Click Here](https://youtu.be/Om2i4kREMEo) to follow a step by step Video
